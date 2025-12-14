@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/login (1).png</file>
+        <file>img/log-in.png</file>
+        <file>img/return.png</file>
+        <file>img/zhuxiao.png</file>
+        <file>img/chaxun.png</file>
+        <file>img/shanchu.png</file>
+        <file>img/tianjia.png</file>
+        <file>img/xiugai.png</file>
+    </qresource>
+</RCC>
